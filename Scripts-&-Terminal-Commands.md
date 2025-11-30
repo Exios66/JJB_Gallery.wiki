@@ -1,4 +1,4 @@
-# SCRIPTS
+# SCRIPTS README
 
 ## 1. render_randomforest.sh
 
