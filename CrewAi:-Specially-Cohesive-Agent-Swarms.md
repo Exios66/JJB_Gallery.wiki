@@ -55,3 +55,8 @@ python interface_cli.py
 - **Literature Reviewer**: Comprehensive academic literature review
 - **Research Designer**: Experimental design and methodology
 - **Academic Data Analyst**: Statistical analysis for research
+
+### Browse the Present CSS Themes Available
+
+* [CSS Subdirectory](https://github.com/Exios66/JJB_Gallery/tree/de79bd173546782c76c1d6dbe6b4504cb9953a0e/assets/css)
+
